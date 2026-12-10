@@ -1,0 +1,26 @@
+[
+  {
+    "id": "supplier_note",
+    "text": "hey, new stock in!! Cotton Kurta - Blue. rate 799 rs per piece. sizes S M L XL. 100% cotton, machine washable, full sleeves. soft and comfy for daily wear"
+  },
+  {
+    "id": "photo_text",
+    "text": "[OCR] URBAN RUNNER SHOES  MRP Rs. 2,499/-  UK 6 7 8 9 10  * lightweight mesh * cushioned sole * anti-slip grip  Built for long daily runs."
+  },
+  {
+    "id": "spreadsheet_row",
+    "text": "SKU 4471 | Leather Wallet | $24.50 | one size | RFID blocking; 6 card slots; genuine leather | Slim wallet that fits in any pocket"
+  },
+  {
+    "id": "missing_price",
+    "text": "Steel water bottle 750ml, keeps drinks cold 24h, leak proof lid, comes in black and silver. Price to be confirmed."
+  },
+  {
+    "id": "not_a_product",
+    "text": "Meeting moved to 4pm tomorrow. Please bring the quarterly report."
+  },
+  {
+    "id": "garbled",
+    "text": "##### ??? 55 xx ### lorem"
+  }
+]
